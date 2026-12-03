@@ -1,2 +1,0 @@
-# calismaplani
-Esnek Çalışma Planı
